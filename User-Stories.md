@@ -65,21 +65,34 @@
 
 * As a logged in user, I should be able to delete my existing product listings.
   * On the `/products/:id` page:
+    * I should be able to click on a Delete button to delete the product listing.
+      * I should be shown a confirmation modal with a Delete and Cancel button before deleting the product.
 
 ## 3. Shops
 
 ### Viewing Shops
 
-*
+* As a logged in _or_ logged out user, I should be able to view the shop of a product.
+  * On the `/shops/:id` page:
+    * I should be shown a detailed view of the shop and its product listings.
 
 ### Creating Shops
 
-*
+* As a logged in user, I should be able to create a new shop.
+  * On the `/shops/new` page:
+    * I should be able to create a shop with a new shop form.
+      * I should be redirected to the new shop's details page upon successfully submitting the form.
 
 ### Updating Shops
 
-*
+* As a logged in user, I should be able to edit my shops' details.
+  * On the `/shops/:id` page:
+    * I should be able to click on an Edit button to update the shop's details.
 
 ### Deleting Shops
 
-*
+* As a logged in user, I should be able to delete my shops.
+  * On the `/shops/:id` page:
+    * I should be able to click on a Delete button to delete the shop.
+      * I should be shown a confirmation modal with a Delete and Cancel button before deleting the shop.
+      * I should be unable to delete the shop if it has active product listings.
