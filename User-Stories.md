@@ -41,8 +41,9 @@
     * I should be shown a selection of products for sale.
     * I should be able to click a product to easily view its product details page.
   * On the `/products/:id` page:
-    * I should be shown a more detailed view of the specific product I selected.
+    * I should be shown a more detailed view of the product.
     * I should be able to view the reviews and overall rating a product has.
+    * I should be able to add the product to my cart or purchase it directly.
 * As a logged in user, I should not see my products that I have listed for sale.
   * On the `/products` page:
     * Products that I have listed for sale should be filtered from the selection.
@@ -56,11 +57,14 @@
 
 ### Updating Products
 
-*
+* As a logged in user, I should be able to edit my existing product listings.
+  * On the `/products/:id` page:
+    * I should be able to click on an Edit button to update the product's details.
 
 ### Deleting Products
 
-*
+* As a logged in user, I should be able to delete my existing product listings.
+  * On the `/products/:id` page:
 
 ## 3. Shops
 
