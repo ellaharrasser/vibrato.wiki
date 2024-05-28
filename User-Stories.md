@@ -96,3 +96,7 @@
     * I should be able to click on a Delete button to delete the shop.
       * I should be shown a confirmation modal with a Delete and Cancel button before deleting the shop.
       * I should be unable to delete the shop if it has active product listings.
+
+## 4. Shopping Carts (WIP)
+
+## 5. Product Reviews (WIP)
