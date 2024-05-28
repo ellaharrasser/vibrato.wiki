@@ -1,3 +1,2 @@
 # MVP Database Schema
-
-[ Image here... ]
+Coming soon...
