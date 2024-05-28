@@ -6,4 +6,4 @@ A Reverb.com clone, using a Flask backend and a React/Redux frontend
 
 > [Features List](https://github.com/ethanharrasser/vibrato/wiki/Features-List)
 
-> [User Stories](google.com)
+> [User Stories](https://github.com/ethanharrasser/vibrato/wiki/User-Stories)
