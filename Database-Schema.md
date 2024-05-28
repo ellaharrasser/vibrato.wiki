@@ -1,3 +1,3 @@
 # MVP Database Schema
 
-!(https://github.com/ethanharrasser/vibrato/assets/147769530/28729f7f-5dbf-4b6e-92a1-e5bf599e138b)
+![Database Schema](https://github.com/ethanharrasser/vibrato/assets/147769530/52073849-a14f-4f1e-bade-ad79b1ab5171)
