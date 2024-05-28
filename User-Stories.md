@@ -55,3 +55,27 @@
       * If I do not yet have a shop to list a product under, I should be prompted to create one instead.
 
 ### Updating Products
+
+*
+
+### Deleting Products
+
+*
+
+## 3. Shops
+
+### Viewing Shops
+
+*
+
+### Creating Shops
+
+*
+
+### Updating Shops
+
+*
+
+### Deleting Shops
+
+*
