@@ -1,3 +1,3 @@
 # MVP Wireframes
 
-[ Images here... ]
+Coming soon...
