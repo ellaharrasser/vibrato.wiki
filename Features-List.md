@@ -26,4 +26,4 @@
 
 ## 6. Categorical Search
 
-- All users can search certain types of products via categories and tags.
+- All users can search certain types of products via categories.
